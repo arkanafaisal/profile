@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@config "../tailwind.config.js";
+
+button {
+    cursor: pointer;
+}
+
+/* Custom Scrollbar Hide */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Fade In Observer Styles */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(3rem); 
+    transition: all 1000ms ease-out;
+}
+.reveal-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Smooth Max Height Transition for Project Details */
+.details-container {
+    max-height: 0;
+    opacity: 0;
+    margin-top: 0;
+    overflow: hidden;
+    transition: all 700ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.details-container.open {
+    max-height: 1000px;
+    opacity: 1;
+    margin-top: 1rem;
+}
+
+/* Mobile Menu Transition helper */
+#mobile-menu {
+    transition-property: transform, opacity, visibility;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 500ms;
+}
+
+/* Custom Mask for Desktop Hero Image blending */
+.hero-image-mask {
+    mask-image: linear-gradient(to right, transparent 0%, black 15%, black 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 15%, black 100%);
+}
+
+/* Mask Gradient untuk Carousel (Gerbang Kiri-Kanan) */
+.mask-gradient-x {
+    mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+    -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+}
+
+/* Pause animasi saat di-hover */
+.pause-on-hover:hover {
+    animation-play-state: paused;
+}
