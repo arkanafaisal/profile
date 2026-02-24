@@ -197,6 +197,7 @@ function handleProjectClick(id) {
 
         // Update Detail Content
         document.getElementById('detail-title').textContent = project.title;
+        document.getElementById('detail-link').href = project.webLink;
         document.getElementById('detail-category').textContent = project.category; 
         document.getElementById('detail-desc').textContent = project.description;
         document.getElementById('detail-result').textContent = project.result;
