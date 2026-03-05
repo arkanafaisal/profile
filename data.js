@@ -188,7 +188,7 @@ const portfolioData = {
         }
     ],
     "contact": {
-        "title": "Let's build something \\nremarkable.",
+        "title": "Let's build something \nremarkable.",
         "subtitle": "Currently available for select freelance opportunities.",
         "email": "arkana.faisal.r@gmail.com",
         "socials": [
